@@ -53,14 +53,14 @@ public class Ejercicio11 {
 		}
 	}
 	
-	public static void retirar() {
+	public static void retirar() { 
 		System.out.print("Ingrese el dinero a retirar: ");
 		double retirar = entrada.nextDouble();
 		if (retirar <= saldo && retirar > 0) {
 			saldo = saldo - retirar;
 			System.out.println("Dinero retirado correctamente");
 		} else {
-			System.err.println("Dinero insuficiente o numero Invalido");
+			System.err.println("Dinero insuficiente o numero Invalido"); 
 		}
 	}
 	
